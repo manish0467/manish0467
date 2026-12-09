@@ -23,6 +23,8 @@ The rest of my time goes into my Arch + Hyprland desktop. The window manager, ba
 
 | Project | What it is | Stars |
 |---|---|---|
+| [tarane](https://github.com/manish0467/tarane) | Native YouTube Music for Android — Kotlin/Compose over a Rust core (ytm-rs) | ![](https://img.shields.io/github/stars/manish0467/tarane?style=flat-square&color=98c379) |
+| [Gist](https://github.com/manish0467/Gist) | Keyboard-first native email client for Arch/Omarchy — Rust mail core, Qt/QML UI | ![](https://img.shields.io/github/stars/manish0467/Gist?style=flat-square&color=98c379) |
 | [dotfiles](https://github.com/manish0467/dotfiles) | Full Omarchy/Hyprland desktop config — 18 GNU Stow packages (Lua · Shell) | ![](https://img.shields.io/github/stars/manish0467/dotfiles?style=flat-square&color=98c379) |
 | [omarchy-arch-updates](https://github.com/manish0467/omarchy-arch-updates) | Omarchy shell widget for pending pacman/AUR updates and Arch Linux news alerts | ![](https://img.shields.io/github/stars/manish0467/omarchy-arch-updates?style=flat-square&color=98c379) |
 | [omarchy-btrfs-snapshots](https://github.com/manish0467/omarchy-btrfs-snapshots) | Btrfs/Snapper snapshot manager widget and panel with rollback safety | ![](https://img.shields.io/github/stars/manish0467/omarchy-btrfs-snapshots?style=flat-square&color=98c379) |
@@ -35,7 +37,8 @@ Merged upstream pull requests.
 
 | My fork | Upstream | Merged PRs |
 |---|---|---|
-| [Filee](https://github.com/manish0467/Filee) (C# · .NET) | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | [#360](https://github.com/KnifeLemon/Filee/pull/360) in-app updater and transactional installer (v2.1.0) · [#1273](https://github.com/KnifeLemon/Filee/pull/1273) Hyprland window rules · [#1317](https://github.com/KnifeLemon/Filee/pull/1317) Arch runtime docs · [#1486](https://github.com/KnifeLemon/Filee/pull/1486) Yazi plugin |
+| [Filee](https://github.com/manish0467/Filee) (C# · .NET) | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | [#360](https://github.com/KnifeLemon/Filee/pull/360) in-app updater and transactional installer (v2.1.0) · [#1273](https://github.com/KnifeLemon/Filee/pull/1273) Hyprland window rules · [#1317](https://github.com/KnifeLemon/Filee/pull/1317) Arch runtime docs · [#1486](https://github.com/KnifeLemon/Filee/pull/1486) Yazi plugin · [#1663](https://github.com/KnifeLemon/Filee/pull/1663) Flea integration |
+| [Flow](https://github.com/manish0467/Flow) (Kotlin) | [Flow-Tube/Flow](https://github.com/Flow-Tube/Flow) | [#2551](https://github.com/Flow-Tube/Flow/pull/2551) Shorts links open in the player · [#2641](https://github.com/Flow-Tube/Flow/pull/2641) paged-grid key guard |
 | [kleeamp](https://github.com/manish0467/kleeamp) (Kotlin) | [cliamp/kleeamp](https://github.com/cliamp/kleeamp) | [#29](https://github.com/cliamp/kleeamp/pull/29) configurable podcast skip controls |
 | [pocket-dots](https://github.com/manish0467/pocket-dots) (Shell) | [diegoMalagrida/pocket-dots](https://github.com/diegoMalagrida/pocket-dots) | [#3](https://github.com/diegoMalagrida/pocket-dots/pull/3) installer consent check before modifying Omarchy Hyprland config |
 | [PKGBUILDS](https://github.com/manish0467/PKGBUILDS) (PKGBUILD) | [Felitendo/PKGBUILDS](https://github.com/Felitendo/PKGBUILDS) | [#53](https://github.com/Felitendo/PKGBUILDS/pull/53) filee-bin GUI symlink, GNOME extension and Hyprland rules |
@@ -43,9 +46,9 @@ Merged upstream pull requests.
 
 ## Recent
 
-I've been writing widgets for the Omarchy shell — pending pacman/AUR updates, Btrfs snapshots, thermal and power profiles, backup freshness. Each one fixes something I got tired of checking by hand.
+I've been writing widgets for the Omarchy shell — pending pacman/AUR updates, Btrfs snapshots, thermal and power profiles, backup freshness. Each one fixes something I got tired of checking by hand. Alongside that: Tarane, a small native YouTube Music client for Android, and Gist, a keyboard-first email client for the desktop.
 
-Upstream, that's a Linux in-app updater, Hyprland window rules, Arch runtime docs and a Yazi plugin in Filee; podcast skip controls in kleeamp; an installer consent check in pocket-dots; and Arch packaging for Filee in PKGBUILDS.
+Upstream, that's a Linux in-app updater, Hyprland window rules, Arch runtime docs, and Yazi and Flea integrations in Filee; Shorts and grid-navigation fixes in Flow; podcast skip controls in kleeamp; an installer consent check in pocket-dots; and Arch packaging for Filee in PKGBUILDS.
 
 ## Tools
 
