@@ -30,6 +30,7 @@ The rest of my time goes into my Arch + Hyprland desktop. The window manager, ba
 | [omarchy-btrfs-snapshots](https://github.com/manish0467/omarchy-btrfs-snapshots) | Btrfs/Snapper snapshot manager widget and panel with rollback safety | ![](https://img.shields.io/github/stars/manish0467/omarchy-btrfs-snapshots?style=flat-square&color=98c379) |
 | [omarchy-thermal-power](https://github.com/manish0467/omarchy-thermal-power) | System thermal metrics, throttling detection, battery and power-profile widget | ![](https://img.shields.io/github/stars/manish0467/omarchy-thermal-power?style=flat-square&color=98c379) |
 | [omarchy-backup-freshness](https://github.com/manish0467/omarchy-backup-freshness) | Dotfiles and backup freshness indicator with interactive TUI diff inspector | ![](https://img.shields.io/github/stars/manish0467/omarchy-backup-freshness?style=flat-square&color=98c379) |
+| [omarchy-keybindings-cheatsheet](https://github.com/manish0467/omarchy-keybindings-cheatsheet) | Searchable keybinding cheat sheet with personal notes and tags, layered over Omarchy's defaults | ![](https://img.shields.io/github/stars/manish0467/omarchy-keybindings-cheatsheet?style=flat-square&color=98c379) |
 
 ## Building on other people's work
 
@@ -62,7 +63,7 @@ Upstream, that's a Linux in-app updater, Hyprland window rules, Arch runtime doc
 ## Contributions
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=manish0467&show_icons=true&hide_border=true&bg_color=191923&title_color=61afef&icon_color=98c379&text_color=e8e8f0&ring_color=61afef" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=manish0467&show_icons=true&hide_border=true&bg_color=191923&title_color=61afef&icon_color=98c379&text_color=e8e8e0&ring_color=61afef" alt="GitHub stats" />
 </p>
 
 <p align="center">
